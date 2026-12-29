@@ -6,7 +6,7 @@ A free, open-source study toolkit for students and self-learners. Works offline 
 - Study plans with equal or earlier-topic-weighted time allocation
 - Progress tracking and downloadable text plans
 - Self-authored flashcards
-- Offline, **rule-based** Python learning helper with four starter lessons (not generative AI)
+- Offline, **rule-based** Python learning helper with ten starter lessons across programming, mathematics, science, English, history, geography, and biology (not generative AI)
 - English, Hindi and Kannada interface labels (learning content remains English)
 - Browser-local data storage and responsive layout
 
@@ -30,3 +30,12 @@ MIT, see `LICENSE`.
 
 ## Credits
 Created with assistance from Microsoft Copilot.
+
+## School topics and teacher demo
+- Class 1–12 selector with seven subjects and illustrative topic lists. These are **not** an official NCERT/CBSE/state-board curriculum and are not grade-validated.
+- Sample fictional teacher profiles, one per subject, with a local-only request preview. **No real teachers, booking, messaging, or professional advice service is provided.**
+- To expand curriculum accurately, contributors should use permitted educational resources, verify grade appropriateness, and cite sources.
+- Upload `curriculum.js` alongside `index.html` and `app.js`; the class selector and teacher demo depend on it.
+
+## Teacher contact demo and verification
+Each fictional teacher card shows a non-working sample email at `example.com`, a deliberately invalid placeholder phone number (`+91 00000 00000`), and **NOT VERIFIED** status. Do not use these details to contact anyone. Real verification requires teacher consent, identity/qualification review, and an appropriate secure contact workflow before any verified badge or real contact details can be published.
