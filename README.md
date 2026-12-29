@@ -1,35 +1,32 @@
-# Shiksha Learning Toolkit
+# Shiksha Learning Toolkit 3.0
 
-A free, privacy-friendly browser app for students and self-learners. It helps people break down study topics, allocate time, track completion, and practice with self-written flashcards.
+A free, open-source study toolkit for students and self-learners. Works offline after downloading. No accounts, tracking, or external API keys.
 
 ## Features
-- Study schedules with equal or earlier-topic-weighted time allocation
-- Completion checkboxes and progress bar
-- Custom question/answer cards for active recall
-- Browser-local persistence with `localStorage`
-- Download study plan as a text file or print it
-- Responsive interface, labels and keyboard-accessible controls
-- No login, external dependencies, server or API keys
+- Study plans with equal or earlier-topic-weighted time allocation
+- Progress tracking and downloadable text plans
+- Self-authored flashcards
+- Offline, **rule-based** Python learning helper with four starter lessons (not generative AI)
+- English, Hindi and Kannada interface labels (learning content remains English)
+- Browser-local data storage and responsive layout
 
-## Try it
-Download `index.html` and open it in a modern browser. No installation needed.
+## Run
+Open `index.html` in a modern browser. For development, use VS Code Live Server or `python -m http.server 8000` in the project folder, then visit `http://localhost:8000`.
 
-## Deploy
-Upload `index.html`, `README.md` and `LICENSE` to a GitHub repository. In repository **Settings > Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, and save. Once deployment finishes, GitHub will display the site URL.
+## Publish with GitHub Pages
+Upload all project files to your GitHub repository's root, including `app.js`. In **Settings > Pages**, deploy from branch `main`, folder `/(root)`.
 
-## Privacy
-Data stays in the browser's local storage and can be removed using **Clear saved plan**. Avoid entering sensitive personal information. Browser clearing or private browsing may remove saved data.
+## Test
+Open `tests.html` in a browser to run basic time-allocation tests.
 
-## Limitations and roadmap
-- This version is **not AI-powered**. It uses deterministic time allocation and user-authored quiz cards.
-- There is no account sync, analytics or demonstrated user adoption.
-- Potential improvements: automated tests, internationalization, optional breaks, topic deadlines, and opt-in AI assistance with transparent privacy controls.
+## Privacy and limitations
+Study data stays in browser localStorage. Clearing site data removes it. This project does **not** currently call a language model, provide personalized AI answers, or have verified user adoption. Translations are a starter set and welcome community review.
 
-## Contributing
-Bug reports, accessibility feedback, documentation improvements and pull requests are welcome. Please describe changes and test in a browser before submitting. Do not include personal data in examples.
+## Contribute
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [good-first-issues.md](good-first-issues.md). Please don't claim users, download figures or contributions without evidence.
 
 ## License
-MIT. See `LICENSE`.
+MIT, see `LICENSE`.
 
 ## Credits
-Initial scaffold and enhancement created with assistance from Microsoft Copilot.
+Created with assistance from Microsoft Copilot.
